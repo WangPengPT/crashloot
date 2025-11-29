@@ -1,0 +1,5 @@
+ID,Name,Description,Type,BaseHealth,BaseAttack,BaseDefense,AttackSpeed,HealthGrowth,AttackGrowth,DefenseGrowth,GoldMin,GoldMax,ItemDropChance
+slime,史莱姆,最弱的怪物,Normal,30,5,2,1.0,1.2,1.15,1.1,5,15,0.2
+goblin,哥布林,狡猾的小怪,Normal,50,8,3,1.2,1.2,1.15,1.1,10,25,0.3
+orc,兽人,强壮的战士,Elite,100,15,8,0.9,1.25,1.2,1.15,30,60,0.5
+dragon,巨龙,强大的Boss,Boss,300,30,15,0.8,1.3,1.25,1.2,100,200,0.9

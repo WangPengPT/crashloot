@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c494ed1f4e038264f912925de4e34b41, type: 3}
+  m_Name: mage
+  m_EditorClassIdentifier: Assembly-CSharp::Megaloot.Data.HeroData
+  heroID: mage
+  heroName: "\u6CD5\u5E08"
+  description: "\u9B54\u6CD5\u4F7F\u7528\u8005"
+  icon: {fileID: 0}
+  portrait: {fileID: 0}
+  baseHealth: 70
+  baseAttack: 18
+  baseDefense: 2
+  baseAttackSpeed: 0.8
+  healthPerLevel: 8
+  attackPerLevel: 5
+  defensePerLevel: 1
+  startingItems:
+  - staff_fire
+  - amulet_health

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eba4bcec2cbe12546bcbc26fea614f77, type: 3}
+  m_Name: Stage_06
+  m_EditorClassIdentifier: Assembly-CSharp::Megaloot.Data.StageData
+  stageNumber: 6
+  stageName: "Boss\u5173"
+  description: "\u5DE8\u9F99\u4E4B\u5DE2"
+  stageType: 1
+  enemies:
+  - enemyData: {fileID: 11400000, guid: 3f89777f64598fb4e81380e53ad36dd3, type: 2}
+    count: 1
+    level: 5
+  goldRewardMin: 200
+  goldRewardMax: 300
+  itemDropCount: 3
+  itemRarityWeights:
+  - rarity: 2
+    weight: 20
+  - rarity: 3
+    weight: 50
+  - rarity: 4
+    weight: 30
+  recommendedLevel: 5
+  difficultyMultiplier: 2

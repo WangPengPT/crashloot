@@ -1,0 +1,7 @@
+StageNumber,Name,Description,Type,Enemies,GoldMin,GoldMax,ItemDropCount,RarityWeights,RecommendedLevel,DifficultyMultiplier
+1,第一关,新手关卡,Normal,"slime:3:1",20,40,1,"Common:60;Uncommon:30;Rare:10",1,1.0
+2,第二关,哥布林巢穴,Normal,"goblin:2:1;slime:1:1",30,60,1,"Common:50;Uncommon:35;Rare:15",2,1.2
+3,第三关,兽人营地,Normal,"orc:1:2;goblin:2:2",50,80,2,"Uncommon:40;Rare:40;Epic:20",3,1.4
+4,第四关,精英挑战,Normal,"orc:2:3",70,100,2,"Uncommon:30;Rare:50;Epic:20",4,1.6
+5,第五关,最终试炼,Normal,"orc:1:4;goblin:3:4",90,120,2,"Rare:40;Epic:40;Legendary:20",5,1.8
+6,Boss关,巨龙之巢,Boss,"dragon:1:5",200,300,3,"Rare:20;Epic:50;Legendary:30",5,2.0

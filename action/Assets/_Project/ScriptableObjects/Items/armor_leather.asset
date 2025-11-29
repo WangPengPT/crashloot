@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c95437202a623fa46abb57c6e61ec737, type: 3}
+  m_Name: armor_leather
+  m_EditorClassIdentifier: Assembly-CSharp::Megaloot.Inventory.ItemData
+  itemName: "\u76AE\u7532"
+  description: "\u8F7B\u4FBF\u7684\u76AE\u8D28\u62A4\u7532"
+  icon: {fileID: 0}
+  itemType: 1
+  rarity: 0
+  shape:
+  - {x: 0, y: 0}
+  - {x: 1, y: 0}
+  - {x: 2, y: 0}
+  - {x: 1, y: 1}
+  attack: 0
+  defense: 8
+  health: 20
+  attackSpeed: 1
+  skills: []

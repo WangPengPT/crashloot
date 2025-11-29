@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eba4bcec2cbe12546bcbc26fea614f77, type: 3}
+  m_Name: Stage_05
+  m_EditorClassIdentifier: Assembly-CSharp::Megaloot.Data.StageData
+  stageNumber: 5
+  stageName: "\u7B2C\u4E94\u5173"
+  description: "\u6700\u7EC8\u8BD5\u70BC"
+  stageType: 0
+  enemies:
+  - enemyData: {fileID: 11400000, guid: 6ea8fab966f2dd14f9040b3d20cf0299, type: 2}
+    count: 1
+    level: 4
+  - enemyData: {fileID: 11400000, guid: a9079abcb0ddaed4cb8cf43971d84130, type: 2}
+    count: 3
+    level: 4
+  goldRewardMin: 90
+  goldRewardMax: 120
+  itemDropCount: 2
+  itemRarityWeights:
+  - rarity: 2
+    weight: 40
+  - rarity: 3
+    weight: 40
+  - rarity: 4
+    weight: 20
+  recommendedLevel: 5
+  difficultyMultiplier: 1.8

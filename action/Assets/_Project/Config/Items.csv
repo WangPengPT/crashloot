@@ -1,0 +1,9 @@
+ID,Name,Description,Type,Rarity,Shape,Attack,Defense,Health,AttackSpeed,Skills
+sword_basic,基础长剑,一把普通的长剑,Weapon,Common,"0,0;0,1",10,0,0,1.0,BasicAttack
+dagger_quick,快速短剑,攻速极快的小型武器,Weapon,Uncommon,"0,0",6,0,0,1.5,BasicAttack
+bow_hunter,猎人之弓,可以同时攻击多个目标,Weapon,Rare,"0,0;1,0;0,1",15,0,0,1.2,MultiShot
+staff_fire,火焰法杖,充满火焰力量的法杖,Weapon,Epic,"0,0;0,1;0,2",8,0,0,0.8,FireBall
+hammer_heavy,重锤,沉重的战锤,Weapon,Rare,"0,0;1,0;0,1;1,1;0,2",25,0,0,0.6,BasicAttack
+armor_leather,皮甲,轻便的皮质护甲,Armor,Common,"0,0;1,0;2,0;1,1",0,8,20,1.0,
+shield_iron,铁盾,坚固的铁盾,Armor,Uncommon,"0,0;1,0;0,1;1,1",0,15,50,1.0,
+amulet_health,生命护符,定期恢复生命值,Accessory,Rare,"0,0",0,5,30,1.0,Heal

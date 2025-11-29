@@ -1,0 +1,5 @@
+ID,Name,Description,Type,Trigger,Cooldown,Damage,TargetCount
+BasicAttack,基础攻击,对敌人造成伤害,Attack,OnCooldown,2,15,1
+MultiShot,多重射击,同时攻击多个敌人,Attack,OnCooldown,4,20,3
+FireBall,火球术,发射火球造成大量伤害,Attack,OnCooldown,5,40,1
+Heal,治疗,恢复生命值,Heal,OnCooldown,8,30,1

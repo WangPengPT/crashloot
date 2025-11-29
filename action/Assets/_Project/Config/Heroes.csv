@@ -1,0 +1,4 @@
+ID,Name,Description,Class,BaseStrength,BaseDexterity,BaseIntelligence,BaseVitality,BaseSpirit,BaseLuck,StrPerLevel,DexPerLevel,IntPerLevel,VitPerLevel,SpiPerLevel,LuckPerLevel,BaseHealth,BaseMana,BasePhyAtk,BaseMagAtk,BasePhyDef,BaseMagDef,BaseAtkSpd,BaseCritRate,BaseCritDmg,StartingItems
+warrior,铁血战士,强壮的近战战士，主力量和体质,Warrior,15,8,5,12,5,5,3,1,1,2,1,1,100,100,10,10,10,10,1.0,0.05,1.5,"sword_basic,armor_leather"
+mage,元素法师,精通魔法的施法者，主智力和精神,Mage,5,8,15,8,12,7,1,1,3,1,2,1,100,100,10,10,10,10,1.0,0.05,1.5,"staff_fire,amulet_health"
+ranger,暗影游侠,敏捷的远程射手，主敏捷和幸运,Ranger,10,15,8,10,7,10,1,3,1,1,1,2,100,100,10,10,10,10,1.0,0.05,1.5,"bow_hunter,dagger_quick"
